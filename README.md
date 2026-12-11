@@ -1,2 +1,9 @@
 # Wooper-heaven
 This Is a project about the Pokemon Wooper that gives fun facts.
+
+# what is it about 
+- Things about wooper
+- Types of evolution forms
+
+# how to run 
+-copy and paste link in the github repo or just use 
